@@ -48,7 +48,7 @@ function App() {
         </section>
 
         <section className="section" id="experiencia" aria-labelledby="experiencia-titulo">
-          <div className="section-title"><span className="eyebrow">01 / Trayectoria</span><h2 id="experiencia-titulo">Experiencia</h2></div>
+          <div className="section-title"><span className="eyebrow">Trayectoria</span><h2 id="experiencia-titulo">Experiencia</h2></div>
           <ol className="timeline">
             <li className="current">
               <p className="when"><time dateTime="2026-04-13">Abril 2026</time> – Actualidad</p>
@@ -78,7 +78,7 @@ function App() {
         </section>
 
         <section className="section" id="proyectos" aria-labelledby="proyectos-titulo">
-          <div className="section-title"><span className="eyebrow">02 / Código</span><h2 id="proyectos-titulo">Proyectos</h2></div>
+          <div className="section-title"><span className="eyebrow">Código</span><h2 id="proyectos-titulo">Proyectos</h2></div>
           <article className="featured" id="proyecto-aws" aria-labelledby="aws-titulo">
             <div>
               <p className="eyebrow">Proyecto destacado</p>
@@ -110,7 +110,7 @@ function App() {
         </section>
 
         <section className="section contact" id="contacto" aria-labelledby="contacto-titulo">
-          <div className="section-title"><span className="eyebrow">03 / Contacto</span><h2 id="contacto-titulo">Hablemos</h2></div>
+          <div className="section-title"><span className="eyebrow">Contacto</span><h2 id="contacto-titulo">Hablemos</h2></div>
           <p>Si quieres hablar de backend, ingeniería de datos o DevOps, puedes escribirme por LinkedIn.</p>
           <div className="actions">
             <Link className="button" href={links.linkedin}>Escribirme por LinkedIn</Link>
