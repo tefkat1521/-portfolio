@@ -55,7 +55,7 @@ function App() {
               <article aria-labelledby="santander">
                 <h3 id="santander">Santander Digital Services</h3>
                 <p className="job">Software Engineer</p>
-                <p>Desarrollo funcionalidades con Java y Spring para una aplicación web de inteligencia de negocio que apoya la toma de decisiones. También desarrollo procesos batch con Java y Apache Spark en Databricks para la carga de datos y trabajo con MongoDB.</p>
+                <p>Desarrollo funcionalidades con Java, Spring y MongoDB para una aplicación web de inteligencia de negocio que apoya la toma de decisiones. También desarrollo procesos batch con Java y Apache Spark en Databricks para la carga de datos.</p>
               </article>
             </li>
             <li>
