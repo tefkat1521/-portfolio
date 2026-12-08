@@ -9,7 +9,7 @@ const links = {
 };
 
 function Link({ href, children, className = '' }) {
-  return <a className={className} href={href}>{children} <span aria-hidden="true">↗</span></a>;
+  return <a className={className} href={href}>{children}</a>;
 }
 
 function App() {
@@ -32,7 +32,7 @@ function App() {
             <p className="role">Software Engineer <span aria-hidden="true">/</span> Backend, datos y DevOps</p>
             <p className="lead">Desarrollo APIs con Java y Spring Boot y procesos de datos con Spark. En Santander Digital Services trabajo en productos para España, con experiencia previa automatizando compilaciones y despliegues con Jenkins.</p>
             <div className="actions">
-              <a className="button" href="#proyecto-aws">Ver proyecto AWS <span aria-hidden="true">↓</span></a>
+              <a className="button" href="#proyecto-aws">Ver proyecto AWS</a>
               <Link className="secondary" href={links.linkedin}>Contactar en LinkedIn</Link>
             </div>
           </div>
@@ -122,7 +122,7 @@ function App() {
           </div>
         </section>
       </main>
-      <footer className="frame site-footer"><span>David Leonel Marchena</span><a href="#inicio">Volver arriba ↑</a></footer>
+      <footer className="frame site-footer"><span>David Leonel Marchena</span><a href="#inicio">Volver arriba</a></footer>
     </>
   );
 }
