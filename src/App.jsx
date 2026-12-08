@@ -112,9 +112,13 @@ function App() {
         <section className="section contact" id="contacto" aria-labelledby="contacto-titulo">
           <div className="section-title"><span className="eyebrow">Contacto</span><h2 id="contacto-titulo">Hablemos</h2></div>
           <p>Si quieres hablar de backend, ingeniería de datos o DevOps, puedes escribirme por LinkedIn.</p>
-          <div className="actions">
-            <Link className="button" href={links.linkedin}>Escribirme por LinkedIn</Link>
-            <Link className="secondary" href={links.github}>Mi perfil de GitHub</Link>
+          <div className="social-links">
+            <a href={links.linkedin} aria-label="Escribirme por LinkedIn">
+              <img src="./icons/linkedin.png" alt="" width="42" height="42" />
+            </a>
+            <a href={links.github} aria-label="Mi perfil de GitHub">
+              <img src="./icons/github.png" alt="" width="42" height="42" />
+            </a>
           </div>
         </section>
       </main>

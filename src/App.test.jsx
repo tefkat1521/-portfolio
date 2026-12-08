@@ -24,7 +24,12 @@ test('enlaza el código, la demo verificada y el contacto', () => {
   const school = screen.getByRole('article', { name: /gestor de incidencias TIC/i });
   expect(within(school).getAllByRole('link')).toHaveLength(1);
   expect(within(school).getByRole('link', { name: 'Ver código del gestor TIC' })).toHaveAttribute('href', expect.stringContaining('IncidenciasTIC_PIO_BAROJA'));
-  expect(screen.getByRole('link', { name: 'Escribirme por LinkedIn' })).toHaveAttribute('href', expect.stringContaining('linkedin.com/in/'));
+  const linkedin = screen.getByRole('link', { name: 'Escribirme por LinkedIn' });
+  const github = screen.getByRole('link', { name: 'Mi perfil de GitHub' });
+  expect(linkedin).toHaveAttribute('href', expect.stringContaining('linkedin.com/in/'));
+  expect(github).toHaveAttribute('href', 'https://github.com/tefkat1521');
+  expect(linkedin.querySelector('img')).toHaveAttribute('src', './icons/linkedin.png');
+  expect(github.querySelector('img')).toHaveAttribute('src', './icons/github.png');
 });
 
 test('no deja enlaces vacíos ni anclas duplicadas', () => {

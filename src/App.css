@@ -71,6 +71,10 @@ h3 { font-size: clamp(1.25rem, 2.6vw, 1.62rem); font-weight: 770; line-height: 1
 .project-line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: .55rem 1.5rem; padding-top: 1.35rem; margin-top: 1.35rem; border-top: 1px solid var(--line); }
 .project-line div { max-width: 65ch; flex: 1 1 27rem; }
 .contact > p { margin-top: .65rem; max-width: 58ch; }
+.social-links { display: flex; flex-wrap: wrap; gap: .75rem clamp(1.25rem, 4vw, 2.5rem); margin-top: 1.15rem; }
+.social-links a { display: grid; place-items: center; width: 4.5rem; height: 4.5rem; border-radius: 50%; background: #f5f6f9; }
+.social-links a:hover { background: #ffefb5; }
+.social-links img { display: block; object-fit: contain; }
 .site-footer { display: flex; justify-content: space-between; gap: .5rem; border-top: 1px solid var(--line); background: var(--paper); padding: .9rem clamp(.85rem,3vw,1.8rem); color: var(--muted); font-size: .83rem; }
 @media (max-width: 760px) {
   body { background-size: 780px auto; }
