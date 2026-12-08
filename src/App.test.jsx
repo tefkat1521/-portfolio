@@ -8,8 +8,12 @@ test('presenta Santander como la etapa actual y separa los empleos anteriores', 
   expect(jobs).toHaveLength(3);
   expect(within(jobs[0]).getByRole('heading', { name: 'Santander Digital Services' })).toBeVisible();
   expect(within(jobs[0]).getByText('Software Engineer')).toBeVisible();
-  expect(within(jobs[1]).getByRole('heading', { name: 'Bluetab' })).toBeVisible();
+  expect(within(jobs[0]).getByText(/MongoDB/)).toBeVisible();
+  expect(within(jobs[1]).getByRole('heading', { name: 'Bluetab, an IBM Company' })).toBeVisible();
+  expect(within(jobs[1]).getByText('Software Engineer')).toBeVisible();
+  expect(within(jobs[1]).getByText(/cliente del sector bancario/)).toBeVisible();
   expect(within(jobs[2]).getByRole('heading', { name: 'ALTEN' })).toBeVisible();
+  expect(within(jobs[2]).getByText(/consultor para un organismo nacional.*proyecto Java/)).toBeVisible();
   expect(within(work).getAllByText(/actualidad/i)).toHaveLength(1);
 });
 

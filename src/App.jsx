@@ -55,14 +55,15 @@ function App() {
               <article aria-labelledby="santander">
                 <h3 id="santander">Santander Digital Services</h3>
                 <p className="job">Software Engineer</p>
-                <p>Me incorporé a Santander Digital Services en abril de 2026 como Software Engineer. Contribuyo al desarrollo de nuevas funcionalidades para productos de España y colaboro en el mantenimiento de aplicaciones existentes.</p>
+                <p>Desarrollo funcionalidades con Java y Spring para una aplicación web de inteligencia de negocio que apoya la toma de decisiones. También desarrollo procesos batch con Java y Apache Spark en Databricks para la carga de datos y trabajo con MongoDB.</p>
               </article>
             </li>
             <li>
               <p className="when">Abril 2025 – Marzo 2026</p>
               <article>
-                <h3>Bluetab</h3>
-                <p>Trabajé en desarrollo backend e ingeniería de datos con Java y Spark. Implementé el registro de ejecuciones de procesos de Databricks en MongoDB para consultar su estado y tiempos.</p>
+                <h3>Bluetab, an IBM Company</h3>
+                <p className="job">Software Engineer</p>
+                <p>Como consultor para un importante cliente del sector bancario, desarrollé funcionalidades con Java y Spring para una aplicación web de inteligencia de negocio y apoyo a la toma de decisiones. También desarrollé procesos batch con Java y Apache Spark en Databricks para la carga de datos.</p>
               </article>
             </li>
             <li>
@@ -70,7 +71,7 @@ function App() {
               <article>
                 <h3>ALTEN</h3>
                 <p className="job">DevOps Engineer / Backend Developer</p>
-                <p>Diseñé y mantuve pipelines de integración y entrega continua con Jenkins y Groovy, incorporando análisis estático con SonarQube. También desarrollé funcionalidades en Java.</p>
+                <p>Como consultor para un organismo nacional, diseñé y mantuve pipelines de integración y entrega continua con Jenkins y Groovy, incorporando análisis estático con SonarQube. También desarrollé funcionalidades para un proyecto Java.</p>
               </article>
             </li>
           </ol>
